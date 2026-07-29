@@ -79,7 +79,7 @@ apt-get install hddtemp
 
 ```bash
 # 克隆仓库
-git clone https://github.com/<your-username>/ts-453a-lcd.git
+git clone https://github.com/qq994865664/ts-453a-lcd.git
 cd ts-453a-lcd
 
 # 运行安装脚本
