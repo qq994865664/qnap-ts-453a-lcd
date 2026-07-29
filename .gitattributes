@@ -1,0 +1,6 @@
+# shell 脚本强制使用 LF 换行
+*.sh         text eol=lf
+*.ksh        text eol=lf
+*.md         text auto
+# 二进制文件不处理换行
+*.png *.jpg *.exe *.zip binary
